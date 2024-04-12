@@ -57,19 +57,27 @@ ________________________________________________________________________________
 
 **DNS** ja **IP-osoitteet**
 
-DNS (Domain Name System eli verkkotunnusjärjestelmä) on keskeinen osa internetin toimintaa.
-DNS on hajautetu järjestelmä, jonka avulla voidaan nimetä tietokoneita ja palveluja internetissä tai muissa IP-verkoissa.
+DNS (Domain Name System eli verkkotunnusjärjestelmä) on keskeinen osa internetin toimintaa, joka mahdollistaa helpon ja tehokkaan tavan käyttää verkkosivustoja, palveluja ja muita resursseja internetissä.
+
+DNS on hajautettu järjestelmä, jonka avulla voidaan nimetä tietokoneita ja palveluja internetissä tai muissa IP-verkoissa.
 Se on tärkeä osa internetin infrastruktuuria, ja se toimii puhelinluettelon tavoin kääntäen verkkotunnuksia IP-osoitteiksi. 
 _(esim. www.example.com, käännetään niihin liittyviksi IP-osoitteiksi, kuten 192.0.2.1.)_
 
-Internetin laitteet kommunikoivat keskenään pitkien numeeristen IP-osoitteiden avulla, joiden muistaminen sellaisenaan olisi hankalaa ja epäkäytännöllistä. DNS mahdollistaa ihmisen helpommin muistettavien verkkotunnusten käytön sijaan numerollisten IP-osoitteiden käytön.
+Internetin laitteet kommunikoivat keskenään pitkien numeeristen IP-osoitteiden avulla, joiden muistaminen sellaisenaan olisi hankalaa ja epäkäytännöllistä. DNS auttaa ihmisiä muistamaan verkkolaitteiden osoitteet helposti muistettavien verkkotunnusten avulla. DNS siis toimii periaatteessa kääntäjänä numeerisille IP-osoitteille.
 
 DNS koostuu useista eri osista ja toimii hierarkkisesti. Pääosassa ovat nimipalvelimet (name servers), jotka tallentavat tiedot verkkotunnusten ja niihin liittyvien IP-osoitteiden välisistä yhteyksistä. 
-Nimipalvelun toteuttavia palvelimia kutsutaan nimipalvelimiksi ja niitä on neljää eri tyyppiä
 
+**Nimipalvelun toteuttavia palvelimia kutsutaan nimipalvelimiksi ja niitä on neljää eri tyyppiä:**
 
+**Paikallinen nimipalvelin** _(resolver)_ vastaa käyttäjien nimipalvelupyyntöihin ja hakee niihin vastaukset muilta nimipalvelimilta.
 
-Kun tietokone yrittää käyttää verkkosivustoa tai palvelua, se ensin kysyy nimipalvelimelta vastausta sille verkkotunnukselle liittyvään IP-osoitteeseen.
+**Virallinen tai auktoritatiiviset nimipalvelin** _(authoritative nameserver)_ sisältää ja tarjoaa tietyn verkkotunnuksen DNS-tietueet eli IP-osoitteet, joihin verkkotunnus osoittaa.
 
-Jos nimipalvelin ei tiedä vastausta, se kysyy sitä korkeammalta tasolta, kunnes vastaus löytyy tai tulee selväksi, ettei vastausta ole saatavilla.  DNS:llä on myös muita toimintoja, kuten MX-merkintöjen käsittely sähköpostiliikenteen ohjaamiseksi oikeaan suuntaan ja CNAME-merkintöjen käyttö ohjaamaan yksi verkkotunnus toisen taakse.  Kokonaisuudessaan DNS on kriittinen osa internetin infrastruktuuria, joka mahdollistaa helpon ja tehokkaan tavan käyttää verkkosivustoja, palveluja ja muita resursseja internetissä.
+**Verkkotunnuspalvelin** _(TLD nameserver)_ ohjaa pyynnöt oikealle viralliselle nimipalvelimelle. Niitä on jokaista verkkotunnuspäätettä (kuten .com, .fi, .org...) kohden, ja ne sisältävät nimipalvelintiedot kaikille verkkotunnuksille, jotka loppuvat kyseiseen päätteeseen. Niitä hallitsee IANA.
+
+**Juuripalvelin** _(root nameserver)_ ohjaa pyynnöt oikealle verkkotunnuspalvelimelle. Niitä on yhteensä 13 kappaletta, ja niitä hallitsee IANA.
+
+Kun tietokone yrittää käyttää verkkosivustoa tai palvelua, se kysyy ensin nimipalvelimelta vastausta sille verkkotunnukselle liittyvään IP-osoitteeseen. Jos nimipalvelin ei tiedä vastausta, se kysyy sitä korkeammalta tasolta, kunnes vastaus löytyy tai tulee selväksi, ettei vastausta ole saatavilla. 
+
+DNS:llä on myös muita toimintoja, kuten MX-merkintöjen käsittely sähköpostiliikenteen ohjaamiseksi oikeaan suuntaan ja CNAME-merkintöjen käyttö ohjaamaan yksi verkkotunnus toisen taakse.
 
