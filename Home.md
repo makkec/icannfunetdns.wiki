@@ -81,3 +81,28 @@ Kun tietokone yrittää käyttää verkkosivustoa tai palvelua, se kysyy ensin n
 
 DNS:llä on myös muita toimintoja, kuten MX-merkintöjen käsittely sähköpostiliikenteen ohjaamiseksi oikeaan suuntaan ja CNAME-merkintöjen käyttö ohjaamaan yksi verkkotunnus toisen taakse.
 
+**Miksi DNS kehitettiin?**
+
+Internetin alkuaikoina IP-osoitteita ei osoitettu verkkotunnuksille automaattisesti, vaan tästä työstä oli vastuussa _Elizabeth Feinler_, joka työskenteli tietokonetieteilijänä _Stanford Research Institutessa_. IP-osoitteita ja niihin liitettyjä verkkotunnuksia hallinnoitiin siis manuaalisesti.
+
+On sanomatta selvää, että tämä varhainen järjestelmä osoittautui hyödyttömäksi, kun internetin käyttö alkoi kasvaa: järjestelmän manuaalinen hallinnointi oli tullut tiensä päähän, eikä se ollut enää mahdollista. Oli siis kehitettävä uusi järjestelmä – ja arvasit oikein, tämä järjestelmä on **DNS**.
+
+DNS-järjestelmän kehitti _Paul Mockapetris_ vuonna 1983: hän loi dynaamisen järjestelmän, joka yhdisti IP-osoitteet ja verkkotunnukset automaattisesti ilman manuaalisen taulukon tarvetta. Verkkosivustoille voi edelleen siirtyä kirjoittamalla sivuston IP-osoitteen osoitepalkkiin, mutta Mockapetrisin ansiosta voimme käyttää suoraan verkkotunnuksia. Hän tarjosi DNS-tiedon ilmaiseksi kaikkien saataville.
+
+**DNS-järjestelmään liittyviä turvallisuusriskejä**
+
+_DNS-järjestelmään liittyy yksityisyyskysymysten lisäksi muitakin riskejä._
+
+**DNS-välimuistin myrkytys.** Tässä tapauksessa hakkeri syöttää väärää tietoa DNS-välimuistiin tarkoituksenaan ohjata sinut esimerkiksi haittaohjelmia sisältävälle sivustolle tai sivustolle, joka kerää tietojasi. Seurauksena uhri saattaa ladata laitteelleen haittaohjelman tai antaa yksityisiä tietoja, joita hakkerit voivat hyödyntää monenlaisiin tarkoituksiin. Tätä hyökkäysmuotoa kutsutaan myös nimellä DNS spoofing.
+
+**Reflektiivinen DNS-hyökkäys.** Tämä hyökkäysmuoto on DDoS-hyökkäys:, ja tavoitteena on saada uhrin (joko yksityishenkilön tai yrityksen tai muun organisaation) verkkotoiminta täysin pysähdyksiin. Tässä muodossa hyödynnetään avoimia DNS-palvelimia saamalla ne lähettämään suuren määrän DNS-tietoa uhrille, mikä saa aikaan järjestelmien lamaantumisen.
+
+**DNS-resurssien tyhjennyshyökkäys.** Tämän hyökkäysmuodon tarkoituksena on iskeä nimipalvelimeen saamalla aikaan valtava määrä DNS-kyselyitä. Tästä seuraa se, että internet-palveluntarjoajan nimipalvelin kuormittuu, jolloin asiakkaat eivät pääse käyttämään internetiä normaalisti.
+
+**IP-osoite**
+
+IP-osoite on yksilöivä osoite, jonka perusteella laite tunnistetaan Internetissä tai paikallisessa verkossa. Lyhenne ”IP” tulee sanoista ”Internet Protocol” eli Internet-protokolla, joka on sääntöjoukko, joka säätelee Internetissä tai paikallisessa verkossa lähetettyjen tietojen muotoa.
+Jokaisella verkkoon liitetyllä laitteella on uniikki numerosarjoista koostuva IP-osoite. Laitteella on oltava oma IP-osoite päästäkseen verkkoon.
+
+**Lähteet:**
+
