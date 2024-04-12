@@ -45,7 +45,7 @@ _( https://www.funet.fi/ )_ **funetin omat sivut ovat selkeästi jääneet kiven
 
 **Wikipedia.** **(**https://fi.wikipedia.org/wiki/Funet**)** Hyvä, lyhyt tietopläjäys suomeksi sekä englanniksi mutta Lähteistä päädytään tuonne Funetin omille kivikautisille sivuille.
 
-**CSC.** **(**https://www.csc.fi/funet-kaikki-palvelut**)** Sivustolla parhaat tiedot Funetistä, pääsee syventymään oikein kunnolla.
+**CSC:n nettisivut.** **(**https://www.csc.fi/funet-kaikki-palvelut**)** Sivustolla parhaat tiedot Funetistä, pääsee syventymään oikein kunnolla.
 
 **Chat GPT.** **(**https://chat.openai.com/**)** Aika pitkälti sama tieto kuin Wikipediasta. Ei poikkeavuuksia. 
 
@@ -128,6 +128,6 @@ Näitä molempia hakukoneita käyettiin ensisijaisesti tiedon keräämiseen usei
 
 Tunnetuin tiedonhakusivusto. Wikipedian sisällöt saattavat poiketa muualta löydetystä sisällöstä, mutta Wikipedia sivustoille on lisätty Lähteet, mistä kyseinen tieto on peräisin.
 
-**ChatGPT*
+**ChatGPT**
 
 OpenAI, ei käytä reaaliaikaistatietoa vaan hyödyntää valtavaa tekstidatasettiä mikä koostuu internetistä, kirjoista, artikkeleista sekä muista lähteistä. Chat GPT:ltä ei ollut mahdollista saada lähdetietoja.
