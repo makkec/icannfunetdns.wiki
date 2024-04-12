@@ -1,6 +1,6 @@
-**ICANN**
+# **ICANN**
 
-ICANN eli Internet Corporation for Assigned Names and Numbers on voittoa tavoittelematon organisaatio, joka vastaa useiden Internetin nimiavaruuksien ja numeeristen tilojen ylläpidosta ja menettelyistä. 
+**ICANN** eli Internet Corporation for Assigned Names and Numbers on voittoa tavoittelematon organisaatio, joka vastaa useiden Internetin nimiavaruuksien ja numeeristen tilojen ylläpidosta ja menettelyistä. 
 
 Yksinkertaisemmin sanottuna ICANN hallinnoi verkkotunnusjärjestelmää (DNS), joka toimii ikään kuin Internetin puhelinluettelona, kääntäen verkkotunnuksia IP-osoitteiksi, ja se myös valvoo IP-osoitteiden jakoa ja muita Internet-protokollan (IP) resursseja.
 
@@ -28,7 +28,7 @@ ICANN on Perustettu syyskuussa 1998, josta lähtien ICANN on toiminut Yhdysvalta
 
 _____________________________________________________________________________________________________________________________________________________
 
-** Funet **
+## ** Funet **
 
 Funet (Finnish University and Research Network) on Suomen korkeakoulujen, tutkimuksen ja opetuksen tietoverkko, jota operoi opetusministeriön hallinnoima, valtion kokonaan omistama CSC – Tieteen tietotekniikan keskus.
 
@@ -55,7 +55,7 @@ _( https://www.funet.fi/ )_ **funetin omat sivut ovat selkeästi jääneet kiven
 
 _____________________________________________________________________________________________________________________________________________________
 
-**DNS** ja **IP-osoitteet**
+### **DNS** ja **IP-osoitteet**
 
 DNS (Domain Name System eli verkkotunnusjärjestelmä) on keskeinen osa internetin toimintaa, joka mahdollistaa helpon ja tehokkaan tavan käyttää verkkosivustoja, palveluja ja muita resursseja internetissä.
 
