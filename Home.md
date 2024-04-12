@@ -36,4 +36,4 @@ Funet-tietoverkon kautta yliopistot, ammattikorkeakoulut ja julkiset tutkimuslai
 
 Yksi FUNET:in huomattavimmista ominaisuuksista on sen korkeanopeuksinen runkoverkko, joka mahdollistaa nopean ja luotettavan tiedonsiirron sen jäsenlaitosten välillä. 
 
-![](https://fi.wikipedia.org/wiki/Funet#/media/Tiedosto:FUNET_backbone.svg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/FUNET_backbone.svg/1024px-FUNET_backbone.svg.png)
