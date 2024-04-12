@@ -73,7 +73,7 @@ DNS koostuu useista eri osista ja toimii hierarkkisesti. Pääosassa ovat nimipa
 
 **Virallinen tai auktoritatiiviset nimipalvelin** _(authoritative nameserver)_ sisältää ja tarjoaa tietyn verkkotunnuksen DNS-tietueet eli IP-osoitteet, joihin verkkotunnus osoittaa.
 
-**Verkkotunnuspalvelin** _(TLD nameserver)_ ohjaa pyynnöt oikealle viralliselle nimipalvelimelle. Niitä on jokaista verkkotunnuspäätettä (kuten .com, .fi, .org...) kohden, ja ne sisältävät nimipalvelintiedot kaikille verkkotunnuksille, jotka loppuvat kyseiseen päätteeseen. Niitä hallitsee IANA.
+**Verkkotunnuspalvelin** _(TLD nameserver)_ ohjaa pyynnöt oikealle viralliselle nimipalvelimelle. Niitä on jokaista verkkotunnuspäätettä (kuten .com, .fi, .org...) kohden, ja ne sisältävät nimipalvelintiedot kaikille verkkotunnuksille, jotka loppuvat kyseiseen päätteeseen. Niitä hallitsee IANA. _( Internet Assigned Numbers Authoritya)_
 
 **Juuripalvelin** _(root nameserver)_ ohjaa pyynnöt oikealle verkkotunnuspalvelimelle. Niitä on yhteensä 13 kappaletta, ja niitä hallitsee IANA. _( Internet Assigned Numbers Authoritya)_
 
