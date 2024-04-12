@@ -134,4 +134,4 @@ OpenAI, ei käytä reaaliaikaistatietoa vaan hyödyntää valtavaa tekstidataset
 
 _____________________________________________________________________________________________________________________________________________________
 
-**Tekijät:** **Marcus Ruohonen** sekä _Miikka Kukkonen_
+**Tekijät:** _**Marcus Ruohonen**_ sekä **_Miikka Kukkonen_**
