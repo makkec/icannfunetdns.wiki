@@ -106,3 +106,14 @@ Jokaisella verkkoon liitetyllä laitteella on uniikki numerosarjoista koostuva I
 
 **Lähteet:**
 
+**Wikipedia.** **(**https://fi.wikipedia.org/wiki/DNS**)** Enemmän tietoa englanniksi kuin suomeksi. Erittäin monta eri lähdettä.
+
+**Chat GPT.** **(**https://chat.openai.com/**)** Vähemmän tietoa kuin Wikipediasta, ja suomennos tökki jälleen.
+
+**Google.** **(**https://www.google.com/**)** Toimi hakukoneena, josta pääsi moneen eri tiedonlähdesivustolle.
+
+**NordVPN.** **(**https://nordvpn.com/blog/how-to-change-dns/**)** Paljon tarkkaa tietoa. 
+
+**CloudFlare.** **(**https://www.cloudflare.com/learning/dns/what-is-dns/**)** Englanninkielellä hyvää tietoa.
+
+_____________________________________________________________________________________________________________________________________________________
