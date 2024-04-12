@@ -119,6 +119,14 @@ Jokaisella verkkoon liitetyllä laitteella on uniikki numerosarjoista koostuva I
 _____________________________________________________________________________________________________________________________________________________
 
 **### Tiedonhaku**
-|---|---|---|---|
-Google|Yahoo|Chat GPT|Wikipedia
+
+**Google, Yahoo**
+
+Näitä molempia hakukoneita käyettiin ensisijaisesti tiedon keräämiseen useista eri lähteistä, sekä mahdollisten kotisivujen löytämiseen.
+
+**Wikipedia**
+
+Tunnetuin tiedonhakusivusto. Wikipedian sisällöt saattavat poiketa muualta löydetystä sisällöstä, mutta Wikipedia sivustoille on lisätty Lähteet, mistä kyseinen tieto on peräisin.
+
+**ChatGPT*
 
