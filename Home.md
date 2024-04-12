@@ -130,4 +130,4 @@ Tunnetuin tiedonhakusivusto. Wikipedian sisällöt saattavat poiketa muualta lö
 
 **ChatGPT*
 
-OpenAI, ei käytä reaaliaikaistatietoa vaan hyödyntää valtavaa tekstidatasettiä mikä koostuu internetistä, kirjoista, artikkeleista sekä muista lähteistä.
+OpenAI, ei käytä reaaliaikaistatietoa vaan hyödyntää valtavaa tekstidatasettiä mikä koostuu internetistä, kirjoista, artikkeleista sekä muista lähteistä. Chat GPT:ltä ei ollut mahdollista saada lähdetietoja.
