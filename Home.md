@@ -28,7 +28,7 @@ ICANN on Perustettu syyskuussa 1998, josta lähtien ICANN on toiminut Yhdysvalta
 
 _____________________________________________________________________________________________________________________________________________________
 
-## ** Funet **
+## **Funet**
 
 **Funet** (Finnish University and Research Network) on Suomen korkeakoulujen, tutkimuksen ja opetuksen tietoverkko, jota operoi opetusministeriön hallinnoima, valtion kokonaan omistama CSC – Tieteen tietotekniikan keskus.
 
