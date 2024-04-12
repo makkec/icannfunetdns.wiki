@@ -37,3 +37,18 @@ Funet-tietoverkon kautta yliopistot, ammattikorkeakoulut ja julkiset tutkimuslai
 Yksi FUNET:in huomattavimmista ominaisuuksista on sen korkeanopeuksinen runkoverkko, joka mahdollistaa nopean ja luotettavan tiedonsiirron sen jäsenlaitosten välillä. 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/FUNET_backbone.svg/1024px-FUNET_backbone.svg.png)
+_Funetin verkostointia_
+
+_( https://www.funet.fi/ )_ **funetin omat sivut ovat selkeästi jääneet kiven alle.** Täten niitä ei ole käytetty lähteenä.
+
+**Lähteet**
+
+**Wikipedia.** **(**https://fi.wikipedia.org/wiki/Funet**)** Hyvä, lyhyt tietopläjäys suomeksi sekä englanniksi mutta Lähteistä päädytään tuonne Funetin omille kivikautisille sivuille.
+
+**CSC.** **(**https://www.csc.fi/funet-kaikki-palvelut**)** Sivustolla parhaat tiedot Funetistä, pääsee syventymään oikein kunnolla.
+
+**Chat GPT.** **(**https://chat.openai.com/**)** Aika pitkälti sama tieto kuin Wikipediasta. Ei poikkeavuuksia. 
+
+**Google.** **(**https://www.google.com/**)** Toimi hakukoneena, joista ensimmäisistä linkeistä pääsi suoraan funetin kivikautisille sivuille.
+
+**Yahoo.** **(**https://www.yahoo.com/**)** Toimi toisena hakukoneena, antoi yhtä huonon ensimmäisen linkin kuin Google. _(https://www.funet.fi/pub/sci/bio/life/insecta/lepidoptera/)_ 
