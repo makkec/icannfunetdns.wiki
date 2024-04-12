@@ -119,12 +119,6 @@ Jokaisella verkkoon liitetyllä laitteella on uniikki numerosarjoista koostuva I
 _____________________________________________________________________________________________________________________________________________________
 
 **### Tiedonhaku**
-
-|Google|
-
-Yahoo
-
-Chat GPT
-
-Wikipedia
+|---|---|---|---|
+Google|Yahoo|Chat GPT|Wikipedia
 
