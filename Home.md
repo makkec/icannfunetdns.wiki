@@ -30,7 +30,7 @@ ________________________________________________________________________________
 
 ## ** Funet **
 
-Funet (Finnish University and Research Network) on Suomen korkeakoulujen, tutkimuksen ja opetuksen tietoverkko, jota operoi opetusministeriön hallinnoima, valtion kokonaan omistama CSC – Tieteen tietotekniikan keskus.
+**Funet** (Finnish University and Research Network) on Suomen korkeakoulujen, tutkimuksen ja opetuksen tietoverkko, jota operoi opetusministeriön hallinnoima, valtion kokonaan omistama CSC – Tieteen tietotekniikan keskus.
 
 Funet-tietoverkon kautta yliopistot, ammattikorkeakoulut ja julkiset tutkimuslaitokset saavat ruuhkattomat ja luotettavat tietoliikenneyhteydet toisiinsa, kansainvälisiin tutkimusverkkoihin, kuten esimerkiksi pohjoismaiseen NORDUnet:iin- ja eurooppalaiseen GÉANT:iin, sekä kaupalliseen Internetiin.
 
@@ -57,7 +57,7 @@ ________________________________________________________________________________
 
 ### **DNS** ja **IP-osoitteet**
 
-DNS (Domain Name System eli verkkotunnusjärjestelmä) on keskeinen osa internetin toimintaa, joka mahdollistaa helpon ja tehokkaan tavan käyttää verkkosivustoja, palveluja ja muita resursseja internetissä.
+**DNS** (Domain Name System eli verkkotunnusjärjestelmä) on keskeinen osa internetin toimintaa, joka mahdollistaa helpon ja tehokkaan tavan käyttää verkkosivustoja, palveluja ja muita resursseja internetissä.
 
 DNS on hajautettu järjestelmä, jonka avulla voidaan nimetä tietokoneita ja palveluja internetissä tai muissa IP-verkoissa.
 Se on tärkeä osa internetin infrastruktuuria, ja se toimii puhelinluettelon tavoin kääntäen verkkotunnuksia IP-osoitteiksi. 
