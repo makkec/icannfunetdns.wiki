@@ -117,3 +117,14 @@ Jokaisella verkkoon liitetyllä laitteella on uniikki numerosarjoista koostuva I
 **CloudFlare.** **(**https://www.cloudflare.com/learning/dns/what-is-dns/**)** Englanninkielellä hyvää tietoa.
 
 _____________________________________________________________________________________________________________________________________________________
+
+**### Tiedonhaku**
+
+|Google|
+
+Yahoo
+
+Chat GPT
+
+Wikipedia
+
