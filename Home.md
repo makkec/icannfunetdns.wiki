@@ -38,7 +38,7 @@ _CSC on voittoa tavoittelematon erityistehtäväyhtiö. Osana kansallista tutkim
 Funet-tietoverkon kautta yliopistot, ammattikorkeakoulut ja julkiset tutkimuslaitokset saavat ruuhkattomat ja luotettavat tietoliikenneyhteydet toisiinsa, kansainvälisiin tutkimusverkkoihin, kuten esimerkiksi pohjoismaiseen NORDUnet:iin- ja eurooppalaiseen GÉANT:iin, sekä kaupalliseen Internetiin.
 
 _NORDUnet on Pohjoismaiden kansallisten tutkimusverkkojen yhteistyöorganisaatio, joka tuottaa verkkopalveluita korkeakoulu- ja tiedeyhteisöille._ 
-_Ja GÉANT on yleiseurooppalainen tietoverkko tutkimus- ja koulutusyhteisölle._
+_GÉANT on yleiseurooppalainen tietoverkko tutkimus- ja koulutusyhteisölle._
 
 Yksi FUNET:in huomattavimmista ominaisuuksista on sen korkeanopeuksinen runkoverkko, joka mahdollistaa nopean ja luotettavan tiedonsiirron sen jäsenlaitosten välillä. 
 
