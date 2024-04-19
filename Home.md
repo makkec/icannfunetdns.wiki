@@ -8,8 +8,7 @@ ICANNilla on myös keskeinen rooli varmistaa Internetin DNS:n ja IP-osoitejärje
 
 Sen vastuulla on muun muassa verkkotunnusten myöntäminen ja uusien yleisten ylätason verkkotunnusten (gTLD) kuten .com, .org, .net, jne, käyttöönoton hallinta.
 
-
-ICANN ylläpitää verkkotunnuksiin liittyvän hallinnon lisäksi myös Internet Assigned Numbers Authoritya eli IANAa. IANAn tehtäviin kuuluu hallinnoida esimerkiksi IPv4 ja IPv6 -osoitteiden jakamista globaalilla tasolla
+ICANN ylläpitää verkkotunnuksiin liittyvän hallinnon lisäksi myös Internet Assigned Numbers Authoritya eli IANAa. IANAn tehtäviin kuuluu hallinnoida esimerkiksi IPv4 ja IPv6 -osoitteiden jakamista globaalilla tasolla.
 
 ICANN on Perustettu syyskuussa 1998, josta lähtien ICANN on toiminut Yhdysvaltain kauppaministeriön valvonnan alaisena mutta on kansainvälinen organisaatio.
 
