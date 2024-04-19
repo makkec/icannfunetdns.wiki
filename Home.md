@@ -4,9 +4,10 @@
 
 Yksinkertaisemmin sanottuna ICANN hallinnoi verkkotunnusjärjestelmää (DNS), joka toimii ikään kuin Internetin puhelinluettelona, kääntäen verkkotunnuksia IP-osoitteiksi, ja se myös valvoo IP-osoitteiden jakoa ja muita Internet-protokollan (IP) resursseja.
 
+ICANNilla on myös keskeinen rooli varmistaa Internetin DNS:n ja IP-osoitejärjestelmän vakaus, turvallisuus ja yhteensopivuus.
+
 Sen vastuulla on muun muassa verkkotunnusten myöntäminen ja uusien yleisten ylätason verkkotunnusten (gTLD) kuten .com, .org, .net, jne, käyttöönoton hallinta.
 
-ICANNilla on myös keskeinen rooli varmistaa Internetin DNS:n ja IP-osoitejärjestelmän vakaus, turvallisuus ja yhteensopivuus.
 
 ICANN ylläpitää verkkotunnuksiin liittyvän hallinnon lisäksi myös Internet Assigned Numbers Authoritya eli IANAa. IANAn tehtäviin kuuluu hallinnoida esimerkiksi IPv4 ja IPv6 -osoitteiden jakamista globaalilla tasolla
 
