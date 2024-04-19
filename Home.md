@@ -19,7 +19,7 @@ ICANN on Perustettu syyskuussa 1998, josta lähtien ICANN on toiminut Yhdysvalta
 
 **ICANN Omat nettisivut.** **(**https://www.icann.org/**)** Laajalti tietoa ICANN:ista, tieto ajan tasalla. Pystyy myös katsomaan historiaa. Valitettavasti jos haluaa syventävää tietoa, pitää sivuille kirjautua.
 
-**Wikipedia.** **(**https://fi.wikipedia.org/wiki/ICANN**)** Suomalaisessa Wikipediassa tieto on vanhentunutta, kansainvälisessä selkeästi päivittyneempää.
+**Wikipedia.** **(**https://fi.wikipedia.org/wiki/ICANN**)** Suomalaisessa Wikipediassa tieto on vähäistä ja vanhentunutta, kansainvälisessä selkeästi päivittyneempää.
 
 **Chat GPT.** **(**https://chat.openai.com/**)** Löytyy paljon tietoa mutta Chat GPT ei pysty tarkentamaan tarkkaa tiedonlähdettä. Myös englannista suomeksi kääntäessä saattaa olla kielioppivirheitä.
 
