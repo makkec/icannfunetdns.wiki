@@ -33,6 +33,8 @@ ________________________________________________________________________________
 
 **Funet** (Finnish University and Research Network) on Suomen korkeakoulujen, tutkimuksen ja opetuksen tietoverkko, jota operoi opetusministeriön hallinnoima, valtion kokonaan omistama CSC – Tieteen tietotekniikan keskus.
 
+_CSC on voittoa tavoittelematon erityistehtäväyhtiö. Osana kansallista tutkimusjärjestelmää he kehittävät, integroivat sekä tarjoavat korkeatasoisia tietotekniikkapalveluja ja varmistaa, että Suomi on kehityksen kärjessä._
+
 Funet-tietoverkon kautta yliopistot, ammattikorkeakoulut ja julkiset tutkimuslaitokset saavat ruuhkattomat ja luotettavat tietoliikenneyhteydet toisiinsa, kansainvälisiin tutkimusverkkoihin, kuten esimerkiksi pohjoismaiseen NORDUnet:iin- ja eurooppalaiseen GÉANT:iin, sekä kaupalliseen Internetiin.
 
 _NORDUnet on siis Pohjoismaiden kansallisten tutkimusverkkojen yhteistyöorganisaatio, joka tuottaa verkkopalveluita korkeakoulu- ja tiedeyhteisöille._ 
