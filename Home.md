@@ -104,6 +104,13 @@ _DNS-järjestelmään liittyy yksityisyyskysymysten lisäksi muitakin riskejä._
 IP-osoite on yksilöivä osoite, jonka perusteella laite tunnistetaan Internetissä tai paikallisessa verkossa. Lyhenne ”IP” tulee sanoista ”Internet Protocol” eli Internet-protokolla, joka on sääntöjoukko, joka säätelee Internetissä tai paikallisessa verkossa lähetettyjen tietojen muotoa.
 Jokaisella verkkoon liitetyllä laitteella on uniikki numerosarjoista koostuva IP-osoite. Laitteella on oltava oma IP-osoite päästäkseen verkkoon.
 
+IP-osoitteista yleisempi on IPv4, jonka jälkeen on kehitetty myös IPv6- osoitteet.
+IPv6:n tärkein ero IPv4:ään on IP-osoitteen pituus sekä osoiteavaruudenlaajuus.
+IPv6:ssa käytetään **128**-bittisiä osoitteita, joissa on yli 340 sekstiljoonaa yksilöllistä osoitetta, kun taas IPv4-osoitteen pituus on **32** bittiä, jossa on neljä miljardia yksilöllistä osoitetta.
+
+Tavallisesti IP-osoite esitetään neljän pisteellä erotetun luvun sarjana, esimerkiksi 145.97.39.155.
+IPv6-osoitteille voidaan käyttää lisäksi kirjaimia osoitteen esittämiseen, esimerkiksi 2001:0db8:85a3:08d3:1319:8a2e:0370:7334.
+
 **Lähteet:**
 
 **Wikipedia.** **(**https://fi.wikipedia.org/wiki/DNS**)** Enemmän tietoa englanniksi kuin suomeksi. Erittäin monta eri lähdettä.
