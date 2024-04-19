@@ -35,6 +35,9 @@ ________________________________________________________________________________
 
 Funet-tietoverkon kautta yliopistot, ammattikorkeakoulut ja julkiset tutkimuslaitokset saavat ruuhkattomat ja luotettavat tietoliikenneyhteydet toisiinsa, kansainvälisiin tutkimusverkkoihin, kuten esimerkiksi pohjoismaiseen NORDUnet:iin- ja eurooppalaiseen GÉANT:iin, sekä kaupalliseen Internetiin.
 
+_NORDUnet on siis Pohjoismaiden kansallisten tutkimusverkkojen yhteistyöorganisaatio, joka tuottaa verkkopalveluita korkeakoulu- ja tiedeyhteisöille._ 
+_Ja GÉANT on yleiseurooppalainen tietoverkko tutkimus- ja koulutusyhteisölle._
+
 Yksi FUNET:in huomattavimmista ominaisuuksista on sen korkeanopeuksinen runkoverkko, joka mahdollistaa nopean ja luotettavan tiedonsiirron sen jäsenlaitosten välillä. 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/FUNET_backbone.svg/1024px-FUNET_backbone.svg.png)
